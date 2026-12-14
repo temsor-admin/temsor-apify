@@ -1,0 +1,35 @@
+{
+  "title": "Embroidery File Inspector input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "fileUrls": {
+      "title": "Embroidery file URLs",
+      "type": "array",
+      "description": "Public URLs of machine-embroidery files: DST, PES, PEC, JEF, EXP, VP3, XXX, U01, HUS, SEW, PCS, KSM, TBF and more.",
+      "editor": "stringList",
+      "prefill": ["https://raw.githubusercontent.com/temsor-admin/temsor-apify/main/samples/logo.dst", "https://raw.githubusercontent.com/temsor-admin/temsor-apify/main/samples/logo.pes"]
+    },
+    "convertTo": {
+      "title": "Convert to formats",
+      "type": "array",
+      "editor": "select",
+      "items": { "type": "string", "enum": ["dst", "pes", "jef", "exp", "vp3", "xxx", "u01", "pec"] },
+      "default": [],
+      "description": "Optional. DST = Tajima/most commercial machines, PES = Brother/Babylock, JEF = Janome, EXP = Melco/Bernina, VP3 = Husqvarna/Pfaff, XXX = Singer, U01 = Barudan, PEC = Brother (no header)."
+    },
+    "includePreview": {
+      "title": "Include PNG preview",
+      "type": "boolean",
+      "default": true,
+      "description": "Render the stitches of each file to a PNG image."
+    },
+    "assumeFormat": {
+      "title": "Format when the URL has no extension",
+      "type": "string",
+      "description": "Optional, e.g. 'dst'. Used only when the format cannot be read from the URL.",
+      "editor": "textfield"
+    }
+  },
+  "required": ["fileUrls"]
+}

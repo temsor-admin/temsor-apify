@@ -1,0 +1,3 @@
+apify>=3,<5
+httpx>=0.27
+pyembroidery==1.5.1

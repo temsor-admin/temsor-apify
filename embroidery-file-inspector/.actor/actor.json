@@ -1,0 +1,23 @@
+{
+  "actorSpecification": 1,
+  "name": "embroidery-file-inspector",
+  "title": "Embroidery File Inspector & Converter: DST, PES, JEF, EXP, VP3",
+  "description": "Read any machine-embroidery file (DST, PES, JEF, EXP, VP3, XXX and 40+ more) and get size, stitch count, thread colours, trims, sew-time estimate and a PNG preview. Convert in bulk between formats.",
+  "version": "0.1",
+  "buildTag": "latest",
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "dockerfile": "./Dockerfile",
+  "storages": {
+    "dataset": {
+      "actorSpecification": 1,
+      "views": {
+        "overview": {
+          "title": "Files",
+          "transformation": { "fields": ["sourceUrl", "status", "previewUrl", "format", "widthMm", "heightMm", "stitchCount", "colorCount", "trimCount", "jumpCount", "estimatedSewMinutes", "dstUrl", "pesUrl", "jefUrl", "error"] },
+          "display": { "component": "table", "properties": { "previewUrl": { "format": "image" } } }
+        }
+      }
+    }
+  }
+}

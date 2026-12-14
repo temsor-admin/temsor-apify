@@ -1,0 +1,16 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Embroidery File Inspector output",
+  "properties": {
+    "files": {
+      "type": "string",
+      "title": "File reports (size, stitches, colours, preview, converted links)",
+      "template": "{{links.apiDefaultDatasetUrl}}/items?view=overview"
+    },
+    "converted": {
+      "type": "string",
+      "title": "Converted files and PNG previews",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/keys"
+    }
+  }
+}
