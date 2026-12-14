@@ -19,13 +19,11 @@ Kendi kendine günde $10-20 getiren iki kanal (plan: `/home/hermes/fikir/70-basi
 - Repo: github.com/temsor-admin/temsor-apify (public), örnek görsel `samples/logo.png`.
 
 ## Kalanlar (sırayla)
-1. **Serdar'dan:** açık adres (sokak/no, ilçe/şehir, posta kodu) ve USD hesabının IBAN'ı + banka adı + SWIFT.
-   Apify → aktör → Publishing → Monetization → "billing details and payment method setup here" formu.
-   Doldurulacaklar: Full name = Serdar Küçüklü, Country = Turkey, Payment type = "Different method"
-   (PayPal TR'de yok, Wise hesabı yok). Değişiklik doğrulaması 5 iş günü sürebilir.
-2. Monetization: Pay-per-event, olay adı `design-digitized` (kodla aynı olmalı), fiyat $0,40/tasarım
-   (sitede bir dosya $0,25-0,90). Ardından **Publish Actor**. Display information'da kategoriler:
-   Automation, E-commerce, Developer tools.
+1. ✅ (12-14) Ödeme/fatura bilgisi girildi (Different method, Yapı Kredi IBAN, SWIFT YAPITRISXXX; doğrulama ≤5 iş günü).
+   PPE aktif: `design-digitized` $0,40 (flat), Actor Start $0,00005. Output schema eklendi (build y2rfVyOBaXPE52EEG OK).
+2. **Serdar onayı bekliyor:** Publish Actor → "I agree with the Apify Store Terms" + "Confirm to publish".
+   Sınıflandırıcı sözleşme kabulünü Serdar adına yapmamı engelledi. Serdar "Apify şartlarını kabul ediyorum, yayınla" derse tıklanır.
+   Yayından sonra Display information → kategoriler: Automation, E-commerce, Developer tools (API'de categories=None).
 3. Aktör 2 `embroidery-file-inspector`: pyembroidery ile format dönüştürme, dikiş sayısı, renk listesi, ölçü,
    süre tahmini ve önizleme. Sunucuya ihtiyaç yok.
 4. Etsy: dükkânı **Serdar telefondan** açacak (TR IP; kimlik + selfie Persona; açılış ücreti telefondan ödenir).

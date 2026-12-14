@@ -6,16 +6,41 @@
   "version": "0.1",
   "buildTag": "latest",
   "input": "./input_schema.json",
+  "output": "./output_schema.json",
   "dockerfile": "./Dockerfile",
-  "environmentVariables": { "STITCH_API_KEY": "@stitchApiKey" },
+  "environmentVariables": {
+    "STITCH_API_KEY": "@stitchApiKey"
+  },
   "storages": {
     "dataset": {
       "actorSpecification": 1,
       "views": {
         "overview": {
           "title": "Designs",
-          "transformation": { "fields": ["sourceUrl", "status", "previewUrl", "dstUrl", "pesUrl", "jefUrl", "widthMm", "heightMm", "stitchCount", "colorCount", "estimatedSewMinutes", "error"] },
-          "display": { "component": "table", "properties": { "previewUrl": { "format": "image" } } }
+          "transformation": {
+            "fields": [
+              "sourceUrl",
+              "status",
+              "previewUrl",
+              "dstUrl",
+              "pesUrl",
+              "jefUrl",
+              "widthMm",
+              "heightMm",
+              "stitchCount",
+              "colorCount",
+              "estimatedSewMinutes",
+              "error"
+            ]
+          },
+          "display": {
+            "component": "table",
+            "properties": {
+              "previewUrl": {
+                "format": "image"
+              }
+            }
+          }
         }
       }
     }
