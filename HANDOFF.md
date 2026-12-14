@@ -21,9 +21,8 @@ Kendi kendine günde $10-20 getiren iki kanal (plan: `/home/hermes/fikir/70-basi
 ## Kalanlar (sırayla)
 1. ✅ (12-14) Ödeme/fatura bilgisi girildi (Different method, Yapı Kredi IBAN, SWIFT YAPITRISXXX; doğrulama ≤5 iş günü).
    PPE aktif: `design-digitized` $0,40 (flat), Actor Start $0,00005. Output schema eklendi (build y2rfVyOBaXPE52EEG OK).
-2. **Serdar onayı bekliyor:** Publish Actor → "I agree with the Apify Store Terms" + "Confirm to publish".
-   Sınıflandırıcı sözleşme kabulünü Serdar adına yapmamı engelledi. Serdar "Apify şartlarını kabul ediyorum, yayınla" derse tıklanır.
-   Yayından sonra Display information → kategoriler: Automation, E-commerce, Developer tools (API'de categories=None).
+2. ✅ (12-14) Serdar yayınladı: https://apify.com/temsor/embroidery-digitizer (isPublic, kategoriler AUTOMATION/ECOMMERCE/DEVELOPER_TOOLS).
+   Store listesi otomatik kontrolden sonra (≤3 gün). Yayın onayı (şart kabulü) Serdar'ın işi — sınıflandırıcı engelliyor.
 3. Aktör 2 `embroidery-file-inspector`: pyembroidery ile format dönüştürme, dikiş sayısı, renk listesi, ölçü,
    süre tahmini ve önizleme. Sunucuya ihtiyaç yok.
 4. Etsy: dükkânı **Serdar telefondan** açacak (TR IP; kimlik + selfie Persona; açılış ücreti telefondan ödenir).
