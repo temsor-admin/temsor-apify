@@ -1,0 +1,23 @@
+{
+  "actorSpecification": 1,
+  "name": "embroidery-digitizer",
+  "title": "Embroidery Digitizer: Image/Logo to DST, PES, JEF, EXP, VP3",
+  "description": "Turn logos and images into machine-embroidery files (DST, PES, JEF, EXP, VP3) automatically, with a stitch preview, thread list and quality report. Bulk URLs in, ready-to-sew files out.",
+  "version": "0.1",
+  "buildTag": "latest",
+  "input": "./input_schema.json",
+  "dockerfile": "./Dockerfile",
+  "environmentVariables": { "STITCH_API_KEY": "@stitchApiKey" },
+  "storages": {
+    "dataset": {
+      "actorSpecification": 1,
+      "views": {
+        "overview": {
+          "title": "Designs",
+          "transformation": { "fields": ["sourceUrl", "status", "previewUrl", "dstUrl", "pesUrl", "jefUrl", "widthMm", "heightMm", "stitchCount", "colorCount", "estimatedSewMinutes", "error"] },
+          "display": { "component": "table", "properties": { "previewUrl": { "format": "image" } } }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "title": "Embroidery Digitizer input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "imageUrls": {
+      "title": "Image URLs",
+      "type": "array",
+      "description": "Public URLs of logos or images (PNG, JPG, WEBP, SVG). Flat artwork with few colours works best.",
+      "editor": "stringList",
+      "prefill": [
+        "https://raw.githubusercontent.com/temsor-admin/temsor-apify/main/samples/logo.png"
+      ]
+    },
+    "widthMm": {
+      "title": "Design width (mm)",
+      "type": "integer",
+      "description": "Final sewn width. Typical: left-chest 80-100 mm, cap 50-60 mm, jacket back 250 mm.",
+      "default": 90,
+      "minimum": 20,
+      "maximum": 400
+    },
+    "fabric": {
+      "title": "Fabric",
+      "type": "string",
+      "editor": "select",
+      "enum": [
+        "woven",
+        "denim",
+        "knit",
+        "pique",
+        "performance",
+        "fleece",
+        "towel",
+        "cap",
+        "nylon",
+        "silk",
+        "leather"
+      ],
+      "enumTitles": [
+        "Woven cotton / twill (shirts, totes)",
+        "Denim / heavy canvas",
+        "Knit jersey (t-shirts)",
+        "Pique knit (polos)",
+        "Performance / stretch",
+        "Fleece / sweatshirt",
+        "Towel / terry",
+        "Cap",
+        "Nylon (jackets, bags)",
+        "Silk",
+        "Leather"
+      ],
+      "default": "woven",
+      "description": "Sets density, underlay and pull compensation for the material."
+    },
+    "formats": {
+      "title": "File formats",
+      "type": "array",
+      "editor": "select",
+      "items": {
+        "type": "string",
+        "enum": [
+          "dst",
+          "pes",
+          "jef",
+          "exp",
+          "vp3"
+        ]
+      },
+      "default": [
+        "dst",
+        "pes"
+      ],
+      "description": "DST = Tajima/most commercial machines, PES = Brother/Babylock, JEF = Janome, EXP = Melco/Bernina, VP3 = Husqvarna/Pfaff."
+    },
+    "maxColors": {
+      "title": "Max thread colours",
+      "type": "integer",
+      "description": "Leave empty to detect automatically.",
+      "minimum": 1,
+      "maximum": 12
+    },
+    "includePreview": {
+      "title": "Include stitch preview PNG",
+      "type": "boolean",
+      "default": true
+    }
+  },
+  "required": [
+    "imageUrls"
+  ]
+}
