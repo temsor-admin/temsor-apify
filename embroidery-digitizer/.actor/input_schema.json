@@ -83,7 +83,8 @@
     "includePreview": {
       "title": "Include stitch preview PNG",
       "type": "boolean",
-      "default": true
+      "default": true,
+      "description": "Also save a PNG render of the stitches for each design."
     }
   },
   "required": [
