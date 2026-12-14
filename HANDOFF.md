@@ -23,8 +23,10 @@ Kendi kendine günde $10-20 getiren iki kanal (plan: `/home/hermes/fikir/70-basi
    PPE aktif: `design-digitized` $0,40 (flat), Actor Start $0,00005. Output schema eklendi (build y2rfVyOBaXPE52EEG OK).
 2. ✅ (12-14) Serdar yayınladı: https://apify.com/temsor/embroidery-digitizer (isPublic, kategoriler AUTOMATION/ECOMMERCE/DEVELOPER_TOOLS).
    Store listesi otomatik kontrolden sonra (≤3 gün). Yayın onayı (şart kabulü) Serdar'ın işi — sınıflandırıcı engelliyor.
-3. Aktör 2 `embroidery-file-inspector`: pyembroidery ile format dönüştürme, dikiş sayısı, renk listesi, ölçü,
-   süre tahmini ve önizleme. Sunucuya ihtiyaç yok.
+3. ✅ (12-14) Aktör 2 `temsor/embroidery-file-inspector` (id `D0HRIBdjg77UsgGk1`): pyembroidery, 41 okuma formatı,
+   ölçü/dikiş/atlama/kesme/renk/süre, PNG önizleme, 8 formata dönüşüm. Bulut testi OK (DST+PES 11.521 dikiş; .md ücretsiz hata).
+   PPE `file-inspected` $0,05 aktif, kategoriler ayarlı. **Serdar yayınlayacak:**
+   https://console.apify.com/actors/D0HRIBdjg77UsgGk1/publication → Publish Actor → şart kutusu → Confirm to publish.
 4. Etsy: dükkânı **Serdar telefondan** açacak (TR IP; kimlik + selfie Persona; açılış ücreti telefondan ödenir).
    Sunucu FR IP olduğu için dükkânı tarayıcıdan açmadık, askı riski var. Dükkân açılınca Etsy API anahtarı alınır.
 5. Etsy katalog hattı: tema → çizim → digitize → kalite kapısı → 5 format → mockup → ilan metni → taslak.
